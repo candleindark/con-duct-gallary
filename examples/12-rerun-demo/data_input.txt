@@ -1,0 +1,12 @@
+This is sample input data for the rerun demonstration.
+It contains multiple lines of text that will be analyzed.
+The analysis is deterministic, meaning the same input
+will always produce the exact same output.
+
+This property makes it perfect for demonstrating
+DataLad's rerun capability - we can re-execute the
+analysis and verify we get identical results.
+
+The duct monitoring will show similar resource usage
+patterns across multiple runs, demonstrating both
+computational and resource reproducibility.
