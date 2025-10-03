@@ -1,0 +1,6 @@
+This is a sample input file for the basic script example.
+It contains several words across multiple lines to demonstrate
+the word counting functionality.
+
+The script will count all of these words and report the total.
+This simple example shows how duct and DataLad work together.

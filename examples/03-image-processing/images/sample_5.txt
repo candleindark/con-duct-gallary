@@ -1,0 +1,1 @@
+Sample image data for image 5. This represents pixel data that would be processed.
