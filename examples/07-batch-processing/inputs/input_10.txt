@@ -1,0 +1,1 @@
+Sample input file 10 with some text content for batch processing.
